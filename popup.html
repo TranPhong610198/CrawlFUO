@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>FUO Downloader</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 10px;
+            width: 320px;
+            background-color: #f9f9f9;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #333;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 13px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        button:disabled {
+            background-color: #9E9E9E;
+            cursor: not-allowed;
+        }
+
+        .note {
+            font-size: 11px;
+            color: #777;
+            margin-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>FUO Image Downloader</h3>
+
+    <div style="display: flex; gap: 10px;">
+        <div class="form-group" style="flex: 1;">
+            <label for="startID">Start ID:</label>
+            <input type="number" id="startID" value="77659">
+        </div>
+
+        <div class="form-group" style="flex: 1;">
+            <label for="endID">End ID:</label>
+            <input type="number" id="endID" value="77708">
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="folderName">Thư mục con (nằm trong Downloads):</label>
+        <input type="text" id="folderName" value="FUO_Images" placeholder="Ví dụ: De_Thi_1">
+    </div>
+
+    <button id="downloadBtn">Tải ảnh ngay</button>
+    <div class="note">Lưu ý: Viết thư mục con để dễ dàng phân nhỏ các đợt tải xuống. Ảnh sẽ được tự động xếp vào thư mục
+        con trong thư mục Downloads mặc định.</div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
